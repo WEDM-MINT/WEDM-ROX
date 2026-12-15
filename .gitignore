@@ -1,0 +1,12 @@
+# klucze i dane wlasne - nigdy do repozytorium
+firmware/rox_diag/klucz_antplus.h
+firmware/rox_diag/moje_czujniki.h
+firmware/rox_diag/lokalne.mk
+# oryginalne firmware producenta i paczki z niego zbudowane
+bin/
+*.bin
+test_out/
+build/
+__pycache__/
+*.pyc
+wydania/

@@ -1,0 +1,2 @@
+86ad6e56c1700e85f1c5678607a762cfe3aa2f47
+TinyUSB z pico-sdk 2.2.0, 2026-12-11. Tylko device + CDC + nrf5x.
